@@ -1,6 +1,6 @@
 import os
 
-TAGLINE = "It reads the brief, writes the code, and cashes the bounty before your coffee cools."
+TAGLINE = "You post the bounty at midnight; it ships the fix, passes the checks, and invoices the sunrise."
 
 output_dir = os.environ.get("OUTPUT_DIR", "/output")
 os.makedirs(output_dir, exist_ok=True)
